@@ -52,9 +52,9 @@ Hi! I'm Luan, a Front-end Developer passionate about technology and web developm
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=merakixzz&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api?username=merakixzz&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF"/>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=merakixzz&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9"/>
+<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=merakixzz&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9"/>
 
 </div>
 
