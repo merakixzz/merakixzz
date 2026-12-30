@@ -1,10 +1,3 @@
-
-<div align="center">
-
-<img src="banner-github.png" width="100%" alt="Luan - Front-end Developer"/>
-
-</div>
-
 <img width="2048" height="768" alt="banner-github png" src="https://github.com/user-attachments/assets/5eb78bbf-44d7-46e5-accf-e803d636aec7" />
 <div align="center">
 
