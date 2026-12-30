@@ -48,28 +48,6 @@ Hi! I'm Luan, a Front-end Developer passionate about technology and web developm
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-stats-extended.vercel.app/api?username=merakixzz&show_icons=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=FFFFFF&icon_color=58A6FF&text_color=C9D1D9&ring_color=58A6FF"/>
-
-<img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=merakixzz&layout=compact&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9"/>
-
-</div>
-
----
-
-## 🔥 Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=merakixzz&theme=github-dark-blue&hide_border=true"/>
-
-</div>
-
----
-
 ## 📈 Activity Graph
 
 <div align="center">
