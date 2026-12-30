@@ -12,17 +12,13 @@ Building modern, responsive and user-friendly web experiences.
 </div>
 
 ---
+<img width="1672" height="941" alt="about-me" src="https://github.com/user-attachments/assets/8cc5d423-b415-4f29-9620-0297e8ad2923" />
 
 ## 🚀 About Me
 
-Hi! I'm Luan, a Front-end Developer passionate about technology and web development.
-
-- 💻 Interested in front-end development and UI design.
-- 🎨 I enjoy creating modern and responsive interfaces.
-- 🌱 Always learning and exploring new technologies.
-- ⚡ Focused on writing clean and functional code.
-
-**My goal:** Build clean, responsive and meaningful digital experiences.
+<div align="center">
+  <img src="about-me.png" width="100%" alt="About Me - Luan"/>
+</div>
 
 ---
 
